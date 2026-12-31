@@ -16,4 +16,8 @@
 
 [官网](https://douheng.cn/) · [使用文档](https://docs.douheng.cn/docs/) · [下载中心](https://douheng.cn/download/)
 
+## 联系与交流
+
+微信 `sd_zdhr` · 邮箱 [gjing1st@gmail.com](mailto:gjing1st@gmail.com)
+
 如果斗衡解决了你的问题，欢迎给[主仓库](https://github.com/douheng/douheng)点一个 Star，或在 Issue 分享你的硬件、部署过程和验收结果。
